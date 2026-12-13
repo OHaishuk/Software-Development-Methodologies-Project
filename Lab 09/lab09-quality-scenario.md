@@ -1,0 +1,60 @@
+
+# Lab 09 – Architecture and Quality Scenario
+
+## 1. Quality Concern
+
+**Quality attribute: Reliability**
+
+The Troubleshoot Application should help users submit complete problem reports. Missing information can make it difficult for developers to understand and resolve reported issues.
+
+## 2. Quality Scenario: Reliable Ticket Submission
+
+- **Trigger:** A user attempts to submit a problem report.
+- **Environment:** The user is interacting with the Troubleshoot Application prototype.
+- **Expected response:** The application provides feedback when required information is missing. When the required information is provided, a submission confirmation is displayed.
+- **Measure:** Five submission scenarios will be considered. Incomplete submissions should display validation messages, while complete submissions should reach the confirmation screen.
+
+## 3. Architecture Decision
+
+We considered two design options:
+
+**Option A – Separate error screen**
+
+The application navigates to a separate screen when the user submits incomplete information.
+
+- Advantage: Simple to design.
+- Disadvantage: Users may have difficulty identifying which fields need correction.
+
+**Option B – Inline validation**
+
+The application displays error messages directly below the fields that require attention.
+
+- Advantage: Users can immediately identify and correct missing information.
+- Disadvantage: Requires additional interface elements and design work.
+
+**Decision:** We selected Option B because it provides clearer feedback and makes the form easier to correct without leaving the submission screen.
+
+## 4. Prototype Changes
+
+The Figma prototype was updated with two additional screens:
+
+- **Error State:** Displays messages when the problem description or urgency level is missing.
+- **Success State:** Confirms that the report has been submitted and provides a Back to Home button.
+
+The successful submission flow was connected to the confirmation screen, and the Back to Home button was connected to the Main Page.
+
+## 5. Testing Evidence
+
+| Test | Expected result | Observed result |
+|---|---|---|
+| Error state – missing description | Description error is visible | Passed – visually checked |
+| Error state – missing urgency | Urgency error is visible | Passed – visually checked |
+| Successful submission navigation | Success screen opens | Passed |
+| Back to Home navigation | Main Page opens | Passed |
+
+**Testing limitation:** The error messages are currently demonstrated on a separate Figma screen. Automatic field validation has not been implemented. These checks therefore demonstrate the prototype's visual states and navigation, not actual form validation.
+
+## 6. References
+
+- Figma prototype: [Insert your Figma link here]
+- Project repository: https://github.com/OHaishuk/Software-Development-Methodologies-Project
