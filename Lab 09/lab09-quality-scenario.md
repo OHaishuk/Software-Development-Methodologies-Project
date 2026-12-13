@@ -58,3 +58,17 @@ The successful submission flow was connected to the confirmation screen, and the
 
 - Figma prototype: [https://www.figma.com/design/velyWwfkwER0zDLxfLcSg1/Sem-t%C3%ADtulo?node-id=8-2&t=KfX9dmlwk4AgtBSI-1]
 - Project repository: https://github.com/OHaishuk/Software-Development-Methodologies-Project
+
+## 7. Prototype Evidence
+
+### Original Report Form
+![Original Report Form](report-problem-original.png)
+
+### Error State
+![Error State](report-problem-error.png)
+
+### Success State
+![Success State](report-problem-success.png)
+
+### Main Page
+![Main Page](main-page.png)
