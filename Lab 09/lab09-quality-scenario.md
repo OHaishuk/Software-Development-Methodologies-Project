@@ -57,12 +57,15 @@ The successful submission flow was connected to the confirmation screen, and the
 
 ## 5. Testing Evidence
 
+
 | Test | Expected result | Observed result |
 |---|---|---|
-| Error state – missing description | Description error is visible | Passed – visually checked |
-| Error state – missing urgency | Urgency error is visible | Passed – visually checked |
-| Successful submission navigation | Success screen opens | Passed |
-| Back to Home navigation | Main Page opens | Passed |
+| 1. Empty description | Description error message is displayed | Passed – visually checked |
+| 2. No urgency selected | Urgency error message is displayed | Passed – visually checked |
+| 3. Successful submission | Success screen appears after clicking Submit | Passed – navigation tested |
+| 4. Back to Home | User returns to the Main Page | Passed – navigation tested |
+| 5. Original form display | Form fields and attachment area are visible | Passed – visually checked |
+
 
 **Testing limitation:** The error messages are currently demonstrated on a separate Figma screen. Automatic field validation has not been implemented. These checks therefore demonstrate the prototype's visual states and navigation, not actual form validation.
 
