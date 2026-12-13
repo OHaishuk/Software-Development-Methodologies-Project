@@ -56,5 +56,5 @@ The successful submission flow was connected to the confirmation screen, and the
 
 ## 6. References
 
-- Figma prototype: [Insert your Figma link here]
+- Figma prototype: [https://www.figma.com/design/velyWwfkwER0zDLxfLcSg1/Sem-t%C3%ADtulo?node-id=8-2&t=KfX9dmlwk4AgtBSI-1]
 - Project repository: https://github.com/OHaishuk/Software-Development-Methodologies-Project
