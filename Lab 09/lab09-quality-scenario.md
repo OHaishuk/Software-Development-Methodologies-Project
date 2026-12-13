@@ -34,6 +34,18 @@ The application displays error messages directly below the fields that require a
 
 **Decision:** We selected Option B because it provides clearer feedback and makes the form easier to correct without leaving the submission screen.
 
+### Consequences of the Decision
+
+**Positive consequences:**
+- Users can identify missing information without leaving the report form.
+- Error messages appear close to the fields that need attention.
+- The design provides clearer feedback during ticket submission.
+
+**Trade-offs:**
+- Additional interface elements are required.
+- The form needs separate visual states for errors and successful submission.
+- The current Figma prototype demonstrates these states visually but does not implement automatic field validation.
+
 ## 4. Prototype Changes
 
 The Figma prototype was updated with two additional screens:
